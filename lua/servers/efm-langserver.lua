@@ -14,6 +14,7 @@ return function(lspconfig, capabilities, on_attach)
 	local cpplint = require("efmls-configs.linters.cpplint") -- c/cpp linter
 	local clangformat = require("efmls-configs.formatters.clang_format") -- c/cpp formatter
 	local solhint = require("efmls-configs.linters.solhint") -- solidity linter
+   -- local curlylint = require("efmls-configs.linters.curlylint") -- django linter
 
 	lspconfig.efm.setup({
 		on_attach = on_attach,
@@ -22,6 +23,7 @@ return function(lspconfig, capabilities, on_attach)
 			"c",
 			"cpp",
 			"css",
+            "django",
 			"docker",
 			"go",
 			"html",
@@ -52,6 +54,7 @@ return function(lspconfig, capabilities, on_attach)
 				c = { clangformat, cpplint },
 				cpp = { clangformat, cpplint },
 				css = { prettier },
+               -- django = { django-template-lsp, curlylint },
 				docker = { hadolint, prettier },
 				go = { gofumpt, go_revive },
 				html = { prettier },

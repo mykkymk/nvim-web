@@ -9,7 +9,7 @@ vim.opt.scrolloff = 10 -- Keep 10 lines above/below cursor
 vim.opt.sidescrolloff = 8 -- Keep 8 columns left/right of cursor
 vim.opt.wrap = false -- Don't wrap lines
 vim.opt.cmdheight = 1 -- Command line height
-vim.opt.spelllang = {"en", "de"} -- Set a language for spellchecking
+vim.opt.spelllang = "en_us" -- Set a language for spellchecking
 
 -- Tabbing / Indentation
 vim.opt.tabstop = 4 -- Tab width
@@ -101,6 +101,5 @@ vim.opt.foldlevel = 99 -- Keep all folds open by default
 vim.opt.splitbelow = true  -- Horizontal splits open below
 vim.opt.splitright = true  -- Vertical splits open to the right
 
-
-
+vim.opt.spell = true 
 

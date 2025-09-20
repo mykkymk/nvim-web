@@ -12,6 +12,7 @@ return function(lspconfig, capabilities, on_attach)
 			"scss",
 			"svelte",
 			"vue",
+            "html",
 		},
 	})
 end
